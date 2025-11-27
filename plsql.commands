@@ -1,0 +1,13 @@
+ FUNCTION Close_FYI_Notification (p_notif_list   in NumbersArray,
+                                    P_session    in    VARCHAR2)
+      RETURN VARCHAR2;
+   FUNCTION Close_FYA_Notification (p_notif_list   in  NumbersArray,
+                                    P_Response  in     VARCHAR2,
+                                    P_Comments    in   VARCHAR2,
+                                    P_session     in   VARCHAR2)
+
+                                    PROCEDURE Wf_Delegate (p_notif_list   IN     NumbersArray,
+                          P_New_Role            VARCHAR2,
+                          P_Comments            VARCHAR2,
+                          P_Session             VARCHAR2,
+                          P_Out             OUT VARCHAR2)
